@@ -1,0 +1,17 @@
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.Form1.resources
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.csproj.GenerateResource.cache
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.AssemblyInfoInputs.cache
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.AssemblyInfo.cs
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.csproj.CoreCompileInputs.cache
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.sourcelink.json
+C:\Users\emile\source\repos\blackjack\blackjack\bin\Debug\net10.0-windows\blackjack.exe
+C:\Users\emile\source\repos\blackjack\blackjack\bin\Debug\net10.0-windows\blackjack.deps.json
+C:\Users\emile\source\repos\blackjack\blackjack\bin\Debug\net10.0-windows\blackjack.runtimeconfig.json
+C:\Users\emile\source\repos\blackjack\blackjack\bin\Debug\net10.0-windows\blackjack.dll
+C:\Users\emile\source\repos\blackjack\blackjack\bin\Debug\net10.0-windows\blackjack.pdb
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.dll
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\refint\blackjack.dll
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.pdb
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.genruntimeconfig.cache
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\ref\blackjack.dll
