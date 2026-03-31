@@ -7,6 +7,9 @@ namespace blackjack
 {
     internal class schuffledeck
     {
+
+
+       
         int x = 52;
         string[] deck = {
     "2-Hearts", "3-Hearts", "4-Hearts", "5-Hearts", "6-Hearts", "7-Hearts", "8-Hearts", "9-Hearts", "10-Hearts", "J-Hearts", "Q-Hearts", "K-Hearts", "A-Hearts",
@@ -25,14 +28,33 @@ namespace blackjack
                 string temp = deck[i];
                 deck[i] = deck[j];
                 deck[j] = temp;
+
+
+
+                // gemini code
+                int waarde = getCardValue(deck[i]);
+                Console.WriteLine($"Kaart {deck[i]} heeft waarde {waarde}");
+            // -
+            
             }
+        }
+
+        int getCardValue(string card)
+        {
+            string rank = card.Split('-')[0];
+            if (rank == "J" || rank == "Q" || rank == "K")
+                return 10;
+            else if (rank == "A")
+                return 11;
+            else
+                return int.Parse(rank);
+        }
 }
 
-        
+
+    
 
 
-
-        
 
     }
-}
+    
