@@ -15,3 +15,4 @@ C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\refint
 C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.pdb
 C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.genruntimeconfig.cache
 C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\ref\blackjack.dll
+C:\Users\emile\source\repos\blackjack\blackjack\obj\Debug\net10.0-windows\blackjack.Properties.Resources.resources

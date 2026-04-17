@@ -2,65 +2,60 @@ namespace blackjack
 {
     public partial class Form1 : Form
     {
-        string[] deck = {
-            "2-Hearts", "3-Hearts", "4-Hearts", "5-Hearts", "6-Hearts", "7-Hearts", "8-Hearts", "9-Hearts", "10-Hearts", "J-Hearts", "Q-Hearts", "K-Hearts", "A-Hearts",
-            "2-Diamonds", "3-Diamonds", "4-Diamonds", "5-Diamonds", "6-Diamonds", "7-Diamonds", "8-Diamonds", "9-Diamonds", "10-Diamonds", "J-Diamonds", "Q-Diamonds", "K-Diamonds", "A-Diamonds",
-            "2-Spades", "3-Spades", "4-Spades", "5-Spades", "6-Spades", "7-Spades", "8-Spades", "9-Spades", "10-Spades", "J-Spades", "Q-Spades", "K-Spades", "A-Spades",
-            "2-Clubs", "3-Clubs", "4-Clubs", "5-Clubs", "6-Clubs", "7-Clubs", "8-Clubs", "9-Clubs", "10-Clubs", "J-Clubs", "Q-Clubs", "K-Clubs", "A-Clubs"
-        };
+        Deck deck = new Deck();
+        Hand dealer = new Hand();
+        Hand speler = new Hand();
 
         public Form1()
         {
             InitializeComponent();
         }
 
-        public void shuffle()
+        void UpdateScherm()
         {
-            Random random = new Random();
-            for (int i = 0; i < deck.Length; i++)
-            {
-                int j = random.Next(i, deck.Length);
-                string temp = deck[i];
-                deck[i] = deck[j];
-                deck[j] = temp;
-            }
+            listBox1.Items.Clear();
+            listBox1.Items.Add("SPELER");
+            foreach (string c in speler.Cards) listBox1.Items.Add(c);
+
+            listBox1.Items.Add("");
+            listBox1.Items.Add("DEALER");
+            foreach (string c in dealer.Cards) listBox1.Items.Add(c);
+
+            textBox1.Text = dealer.GetScore().ToString();
         }
 
-        // De methode om de waarde van een kaart te bepalen
-        private int getCardValue(string card)
-        {
-            string rank = card.Split('-')[0];
-            if (rank == "J" || rank == "Q" || rank == "K")
-                return 10;
-            else if (rank == "A")
-                return 11;
-            else
-                return int.Parse(rank);
-        }
-
+        // Knop: Start
         private void button1_Click(object sender, EventArgs e)
         {
-            shuffle();
-            listBox1.Items.Clear();
+            deck.Shuffle();
+            speler.Clear();
+            dealer.Clear();
 
-            int totaleScore = 0;
+            // Deel kaarten
+            speler.Add(deck.DealCard());
+            dealer.Add(deck.DealCard());
+            speler.Add(deck.DealCard());
+            dealer.Add(deck.DealCard());
 
-            // We laten alle kaarten zien in de lijst
-            foreach (string kaart in deck)
-            {
-                listBox1.Items.Add(kaart);
-            }
+            // Computer stopt automatisch bij 17
+            while (speler.GetScore() < 17)
+                speler.Add(deck.DealCard());
 
-            // Stel je voor: je pakt de eerste 2 kaarten voor de speler
-            // We tellen de waarden van de eerste twee kaarten uit het geschudde deck op
-            totaleScore = getCardValue(deck[0]) + getCardValue(deck[1]);
-
-            // Toon de score van de eerste twee kaarten in de TextBox
-            textBox1.Text = totaleScore.ToString();
-
-            label1.Text = "The deck is shuffled!";
+            UpdateScherm();
+            
         }
 
-        private void Form1_Load(object sender, EventArgs e) { }
+        // Knop: Hit
+        private void button2_Click(object sender, EventArgs e)
+        {
+            dealer.Add(deck.DealCard());
+            UpdateScherm();
+
+            if (dealer.GetScore() > 21)
+                label1.Text = "Je bent over de 21 af! Speler wint.";
+        }
+
+        
+      
     }
 }
